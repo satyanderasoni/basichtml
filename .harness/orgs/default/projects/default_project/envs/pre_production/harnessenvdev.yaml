@@ -1,0 +1,6 @@
+environment:
+  name: harness-envdev
+  identifier: harnessenvdev
+  orgIdentifier: default
+  projectIdentifier: default_project
+  type: PreProduction
